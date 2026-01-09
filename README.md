@@ -4,14 +4,12 @@
 
 ## MVP核心功能
 - 4人小组在VR中进行远程创意讨论
-- 极低延迟的空间化语音
 - 3D协同绘制
 - 支持Meta Quest 2/3和Pico 3
 
 ## 技术栈
 - VR客户端：Unity 2022.3 LTS
 - 网络框架：Netcode for GameObjects (NGO) + Unity Relay Service
-- 语音方案：Unity Voice Chat + Unity Transport
 - 部署目标：Meta Quest 2/3, Windows PC VR, Pico 3
 - 许可证：MIT License
 
